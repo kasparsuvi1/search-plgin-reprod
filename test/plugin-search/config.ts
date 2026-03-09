@@ -86,7 +86,10 @@ export default buildConfigWithDefaults({
       searchOverrides: {
         access: {
           // Used for int test
-          delete: ({ req: { user } }) => user?.email === devUser.email,
+          create: ({ req: { user } }) => true,
+          read: ({ req: { user } }) => true,
+          update: ({ req: { user } }) => true,
+          delete: ({ req: { user } }) => true,
         },
         fields: ({ defaultFields }) => [
           ...defaultFields,
@@ -109,6 +112,7 @@ export default buildConfigWithDefaults({
           {
             name: 'excerpt',
             type: 'textarea',
+            localized: true,
             admin: {
               position: 'sidebar',
             },

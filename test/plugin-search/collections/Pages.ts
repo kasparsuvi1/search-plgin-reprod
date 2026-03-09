@@ -25,6 +25,7 @@ export const Pages: CollectionConfig = {
       name: 'excerpt',
       label: 'Excerpt',
       type: 'text',
+      localized: true,
     },
   ],
 }
